@@ -8,10 +8,10 @@ $a = 10;//integer
 $b ='dez'; //string
 
 $a1 = new Aluno();//objeto Aluno
-$a1 ->nome = 'eduardo';
-$a1 ->cpf = '000.000.000-00';
+$a1 ->nome = 'fulano';
+$a1 ->cpf = '111.444.777-35';
 
-$a1 ->nome = 'Eduardo';
+$a1 ->nome = 'Fulano';
 
 
 $cursoPHP = new Curso();//objeto curso

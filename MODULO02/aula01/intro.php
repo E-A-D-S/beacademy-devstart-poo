@@ -9,7 +9,7 @@ $b ='dez'; //string
 
 $a1 = new Aluno();//objeto Aluno
 $a1 ->nome = 'eduardo';
-$a1 ->cpf = '028.639.070-18';
+$a1 ->cpf = '000.000.000-00';
 
 $a1 ->nome = 'Eduardo';
 

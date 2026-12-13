@@ -7,7 +7,7 @@ include 'GestorGeral.php';
 
 
 
-$c1 = new Cliente('exemplo@exemplo.com', 'SUA_SENHA_AQUI'); //construtor do usuario
+$c1 = new Cliente('fulano@exemplo.com', '12345678'); //construtor do usuario
 $c1-> setNome('EDUARDO');
 $c1-> setDataCadastro('01/01/2019');
 
